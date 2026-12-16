@@ -17,7 +17,7 @@ tests/               production browser checks for both sites
 
 ## Local development
 
-Use Node 24 (see `.node-version`) and pnpm 11.18.0.
+Use Node 24 (see `.node-version`) and pnpm 12.27.0.
 
 ```sh
 pnpm install
